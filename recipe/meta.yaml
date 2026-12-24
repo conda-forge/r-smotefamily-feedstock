@@ -3,7 +3,7 @@
 
 package:
   name: r-smotefamily
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e2121a6b18a06681854f6db91dcd75e00db6d446502e75d6d518377a09339315
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
